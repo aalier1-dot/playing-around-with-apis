@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+APP_DIR="${APP_DIR:-/opt/weatherready}"
+SERVER_ID="${SERVER_ID:-web}"
+
+echo "Installing application in ${APP_DIR}"
+sudo mkdir -p "${APP_DIR}"
+sudo cp -a . "${APP_DIR}/"
+cd "${APP_DIR}"
+
+if command -v docker >/dev/null 2>&1; then
+  sudo SERVER_ID="${SERVER_ID}" docker compose up -d --build
+  sudo cp nginx.conf /etc/nginx/sites-available/weatherready
+  sudo ln -sfn /etc/nginx/sites-available/weatherready /etc/nginx/sites-enabled/weatherready
+  sudo nginx -t
+  sudo systemctl reload nginx
+else
+  if command -v node >/dev/null 2>&1; then
+    npm ci --omit=dev
+    cat >/tmp/weatherready.service <<EOF
+[Unit]
+Description=WeatherReady
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=${APP_DIR}
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=SERVER_ID=${SERVER_ID}
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+EOF
+    sudo cp /tmp/weatherready.service /etc/systemd/system/weatherready.service
+    sudo cp nginx.conf /etc/nginx/sites-available/weatherready
+    sudo ln -sfn /etc/nginx/sites-available/weatherready /etc/nginx/sites-enabled/weatherready
+    sudo systemctl daemon-reload
+    sudo systemctl enable --now weatherready
+    sudo nginx -t
+    sudo systemctl reload nginx
+  else
+    echo "Node.js is required on the web server." >&2
+    exit 1
+  fi
+fi

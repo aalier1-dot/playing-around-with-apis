@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+npm-debug.log*
+.DS_Store
+codevibe-report.json

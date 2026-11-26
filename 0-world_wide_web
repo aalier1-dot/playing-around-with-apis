@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Displays information about the subdomains of a domain
+
+get_info() {
+    local domain="$1"
+    local sub="$2"
+    dig "$sub.$domain" | grep -A1 'ANSWER SECTION:' | tail -1 | awk -v s="$sub" '{print "The subdomain " s " is a " $4 " record and points to " $5}'
+}
+
+if [ -n "$2" ]; then
+    get_info "$1" "$2"
+else
+    for sub in www lb-01 web-01 web-02; do
+        get_info "$1" "$sub"
+    done
+fi 
+   for sub in www lb-01 web-01 web-02; do
+        get_info "$1" "$sub"
+    done
+    
