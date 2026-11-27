@@ -13,8 +13,4 @@ else
     for sub in www lb-01 web-01 web-02; do
         get_info "$1" "$sub"
     done
-fi 
-   for sub in www lb-01 web-01 web-02; do
-        get_info "$1" "$sub"
-    done
-    
+fi
