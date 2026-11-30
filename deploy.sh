@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-APP_DIR="${APP_DIR:-/opt/weatherready}"
+APP_DIR="${APP_DIR:-/opt/health-insight}"
 SERVER_ID="${SERVER_ID:-web}"
 
 echo "Installing application in ${APP_DIR}"
@@ -11,16 +11,16 @@ cd "${APP_DIR}"
 
 if command -v docker >/dev/null 2>&1; then
   sudo SERVER_ID="${SERVER_ID}" docker compose up -d --build
-  sudo cp nginx.conf /etc/nginx/sites-available/weatherready
-  sudo ln -sfn /etc/nginx/sites-available/weatherready /etc/nginx/sites-enabled/weatherready
+  sudo cp nginx.conf /etc/nginx/sites-available/health-insight
+  sudo ln -sfn /etc/nginx/sites-available/health-insight /etc/nginx/sites-enabled/health-insight
   sudo nginx -t
   sudo systemctl reload nginx
 else
   if command -v node >/dev/null 2>&1; then
     npm ci --omit=dev
-    cat >/tmp/weatherready.service <<EOF
+    cat >/tmp/health-insight.service <<EOF
 [Unit]
-Description=WeatherReady
+Description=HealthInsight
 After=network.target
 
 [Service]
@@ -36,11 +36,11 @@ RestartSec=5
 [Install]
 WantedBy=multi-user.target
 EOF
-    sudo cp /tmp/weatherready.service /etc/systemd/system/weatherready.service
-    sudo cp nginx.conf /etc/nginx/sites-available/weatherready
-    sudo ln -sfn /etc/nginx/sites-available/weatherready /etc/nginx/sites-enabled/weatherready
+    sudo cp /tmp/health-insight.service /etc/systemd/system/health-insight.service
+    sudo cp nginx.conf /etc/nginx/sites-available/health-insight
+    sudo ln -sfn /etc/nginx/sites-available/health-insight /etc/nginx/sites-enabled/health-insight
     sudo systemctl daemon-reload
-    sudo systemctl enable --now weatherready
+    sudo systemctl enable --now health-insight
     sudo nginx -t
     sudo systemctl reload nginx
   else

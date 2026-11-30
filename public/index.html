@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practical Drag Performance Health and adverse-event explorer">
+  <title>MARA DRUG | Drag Performance Health</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Drag Performance Health</p>
+      <h1>MARA DRUG</h1>
+    </div>
+    <div id="serverBadge" class="server-badge">Checking server...</div>
+  </header>
+
+  <main>
+    <section class="search-panel" aria-label="Drug search">
+      <form id="searchForm">
+        <label for="searchInput">Search a drug name</label>
+        <div class="search-row">
+          <input id="searchInput" name="q" type="search" placeholder="Try aspirin or ibuprofen" autocomplete="off"
+            required>
+          <button type="submit">Search</button>
+        </div>
+      </form>
+      <button id="exampleButton" class="location-button" type="button">Try aspirin</button>
+    </section>
+
+    <div id="notice" class="notice" role="status" aria-live="polite"></div>
+
+    <section id="dashboard" class="dashboard" hidden>
+      <div class="location-heading">
+        <div>
+          <p class="eyebrow">SEARCH RESULTS</p>
+          <h2 id="drugName">--</h2>
+        </div>
+        <p id="updatedAt"></p>
+      </div>
+
+      <section class="current-grid">
+        <article class="card current-card">
+          <div>
+            <p class="card-label">Records analyzed</p>
+            <div id="recordIcon" class="weather-icon">Rx</div>
+          </div>
+          <div>
+            <p id="recordCount" class="temperature">--</p>
+            <p id="searchText" class="weather-text">Loading reported events</p>
+          </div>
+          <dl class="metrics">
+            <div>
+              <dt>Serious reports</dt>
+              <dd id="seriousCount">--</dd>
+            </div>
+            <div>
+              <dt>Unique reactions</dt>
+              <dd id="reactionCount">--</dd>
+            </div>
+            <div>
+              <dt>Newest report</dt>
+              <dd id="latestDate">--</dd>
+            </div>
+            <div>
+              <dt>Oldest report</dt>
+              <dd id="oldestDate">--</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="card air-card">
+          <p class="card-label">Most reported reaction</p>
+          <p id="topReaction" class="aqi-value">--</p>
+          <p id="topReactionCount" class="aqi-text">--</p>
+          <p class="pollutants">Counts show frequency across available reports, not risk or incidence.</p>
+        </article>
+      </section>
+
+      <section class="card">
+        <div class="section-toolbar">
+          <div>
+            <p class="card-label">Reported reactions</p>
+            <h3>Reaction overview</h3>
+          </div>
+          <select id="reactionFilter" aria-label="Filter reported reactions">
+            <option value="all">All reactions</option>
+            <option value="common">100+ reports</option>
+          </select>
+          <button id="sortButton" class="sort-button" type="button">Sort: most frequent</button>
+        </div>
+        <div id="reactionList" class="hourly-list"></div>
+      </section>
+
+      <section class="card">
+        <p class="card-label">Recent reports</p>
+        <h3>Adverse-event records</h3>
+        <div id="eventList" class="event-list"></div>
+      </section>
+    </section>
+  </main>
+  <footer>
+    <p>Data by <a href="https://open.fda.gov/apis/drug/event/" target="_blank" rel="noreferrer">openFDA</a>.
+      Informational only; not medical advice.</p>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>  

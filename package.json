@@ -1,14 +1,14 @@
 {
-  "name": "weather-ready",
+  "name": "",
   "version": "1.0.0",
   "private": true,
-  "description": "A practical outdoor planning dashboard powered by Open-Meteo.",
+  "description": "A practical drug safety dashboard powered by openFDA.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
     "test": "node --test"
-  },
+  }, 
   "dependencies": {
     "express": "^4.21.2",
     "helmet": "^8.0.0"

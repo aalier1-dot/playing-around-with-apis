@@ -1,27 +1,28 @@
-# WeatherReady
-
-WeatherReady is a practical outdoor-planning web application. It combines location search, a 7-day forecast, 24-hour hourly planning, wind/humidity/rain details, and current air quality so a user can decide whether to travel, exercise, commute, or schedule an outdoor activity.
+# HealthInsight
+HealthInsight is a practical drug-safety web application built with HTML, CSS, JavaScript, Node.js, and Express. It searches the official openFDA drug-adverse-event dataset, summarizes reported reactions, and presents recent event records in a clear interface.
 
 ## Features
 
-- Search for a city or use browser geolocation.
-- View current temperature, apparent temperature, humidity, wind, precipitation, and weather condition.
-- Filter the next 24 hours for dry or warm conditions.
-- Sort hourly conditions chronologically or by highest temperature.
-- Review 7-day forecast data and US AQI category.
+- Search a drug name and retrieve openFDA adverse-event reports.
+- Review total available records and serious-report counts.
+- Identify the most frequently reported reactions.
+- Filter reactions to 100 or more reports.
+- Sort reactions by highest or lowest report count.
+- Browse recent individual adverse-event records.
 - Graceful loading, API, validation, timeout, and network error states.
 - Server-side 10-minute cache for external API responses.
 - `/api/health` endpoint for load-balancer health checks and server identification.
+
+This application is informational only and is not medical advice. openFDA reports are voluntary and do not establish that a drug caused a reaction.
 
 ## APIs
 
 No API key is required.
 
-- [Open-Meteo Forecast API](https://open-meteo.com/en/docs)
-- [Open-Meteo Geocoding API](https://open-meteo.com/en/docs/geocoding-api)
-- [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api)
+- [openFDA Drug Adverse Event API](https://open.fda.gov/apis/drug/event/)
+- [openFDA API documentation](https://open.fda.gov/apis/)
 
-Open-Meteo provides the data and is attributed in the application footer and this README.
+openFDA provides the data and is attributed in the application footer and this README.
 
 ## Local setup
 
@@ -32,7 +33,7 @@ npm install
 npm start
 ```
 
-Open `http://localhost:3000`. The geolocation browser feature requires HTTPS or localhost.
+Open `http://localhost:3000`.
 
 For development with restarts:
 
@@ -74,8 +75,8 @@ On Web01:
 ```bash
 sudo apt update
 sudo apt install -y nginx nodejs npm
-git clone <YOUR_GITHUB_REPOSITORY_URL> /tmp/weatherready
-cd /tmp/weatherready
+git clone https://github.com/aalier1-dot/playing-around-with-apis.git /tmp/Drag Performance Health
+cd /tmp/Drag Performance Health
 SERVER_ID=web-01 bash deploy.sh
 ```
 
@@ -84,8 +85,8 @@ On Web02:
 ```bash
 sudo apt update
 sudo apt install -y nginx nodejs npm
-git clone <YOUR_GITHUB_REPOSITORY_URL> /tmp/weatherready
-cd /tmp/weatherready
+git clone https://github.com/aalier1-dot/playing-around-with-apis.git /tmp/health-insight
+cd /tmp/Drag Performance Health
 SERVER_ID=web-02 bash deploy.sh
 ```
 
@@ -133,7 +134,7 @@ The deployment is zero-downtime for application updates when rolling:
 
 ```bash
 # Run on Web01, verify health, then repeat on Web02
-cd /opt/weatherready
+cd /opt/health-insight
 sudo SERVER_ID=web-01 docker compose up -d --build
 curl http://127.0.0.1:3000/api/health
 ```
@@ -150,11 +151,11 @@ curl http://127.0.0.1:3000/api/health
 
 ## Challenges
 
-The main implementation challenge was presenting changing external data reliably without exposing API requests to browser CORS issues. The server now validates inputs, proxies and caches requests, and converts upstream outages into clear user-facing errors. Deployment also distinguishes application health from backend availability through `/api/health`, allowing the load balancer to remove failed web servers.
+The main implementation challenge was presenting external health data reliably without exposing upstream API handling or allowing malformed searches. The server validates input, escapes openFDA search terms, proxies and caches requests, and converts upstream outages into clear user-facing errors. Deployment distinguishes application health from backend availability through `/api/health`, allowing the load balancer to remove failed web servers.
 
 ## Third-party resources
 
-- Open-Meteo and its official APIs
+- openFDA and its official Drug Adverse Event API
 - Node.js and Express
 - Helmet
 - Docker and Docker Compose

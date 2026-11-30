@@ -1,5 +1,5 @@
 services:
-  weatherready:
+  health-insight:
     build: .
     restart: unless-stopped
     environment:
