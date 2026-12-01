@@ -166,4 +166,5 @@ The main implementation challenge was presenting external health data reliably w
 
 - GitHub repository: https://github.com/aalier1-dot/playing-around-with-apis
 - Deployed website: https://adhieu.tech/ 
-- Demo video: 
+- Demo video: https://drive.google.com/file/d/1HDBMHSrhcpLRNx3tsUAEh1tTzEzRaAQw/view?usp=sharing
+
