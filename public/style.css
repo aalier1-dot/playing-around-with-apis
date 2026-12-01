@@ -22,9 +22,8 @@ body {
   background: var(--page);
   font-family: Inter, "Segoe UI", Arial, sans-serif;
 }
-webkit-file-upload-button
 
-.topbar {
+webkit-file-upload-button .topbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -76,7 +75,7 @@ main {
   box-shadow: var(--shadow);
 }
 
-.search-panel label{
+.search-panel label {
   display: block;
   margin-bottom: 7px;
   font-weight: 750;
@@ -363,34 +362,23 @@ footer a {
     grid-template-columns: 1fr;
   }
 
-  .location-button {
-    width: 100%;
-  }
-
-  .current-grid {
-    grid-template-columns: 1fr;
-  }
-
+  /* Fix: large record count overlapping the metrics column */
   .current-card {
-    grid-template-columns: 75px 1fr;
-  }
-  .metrics {
-    grid-column: 1 / -1;
-  }
-
-  .section-toolbar {
-    grid-template-columns: 1fr 1fr;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
   }
 
-  .section-toolbar div {
-    grid-column: 1 / -1;
+  .current-card .temperature {
+    font-size: clamp(2rem, 6vw, 3.25rem);
+    line-height: 1.1;
+    margin: 0;
+    overflow-wrap: anywhere;
   }
 
-  .event-item {
-    grid-template-columns: 1fr;
+  .current-card .metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
   }
-
-  .event-item dl {
-    grid-template-columns: 1fr 1fr;
-  }
-}
+  
