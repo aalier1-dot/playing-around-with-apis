@@ -1,0 +1,414 @@
+{
+  "today": {
+    "date": "2026-11-30",
+    "totalEvents": 20,
+    "totalAISuggestions": 0,
+    "totalAILines": 0,
+    "totalManualLines": 17,
+    "aiPercentage": 0,
+    "averageReviewTime": 0,
+    "sessionCount": 0,
+    "toolBreakdown": {
+      "copilot": {
+        "tool": "copilot",
+        "suggestionCount": 0,
+        "acceptedCount": 0,
+        "rejectedCount": 0,
+        "linesGenerated": 0,
+        "averageReviewTime": 0
+      },
+      "cursor": {
+        "tool": "cursor",
+        "suggestionCount": 0,
+        "acceptedCount": 0,
+        "rejectedCount": 0,
+        "linesGenerated": 0,
+        "averageReviewTime": 0
+      },
+      "claude-code": {
+        "tool": "claude-code",
+        "suggestionCount": 0,
+        "acceptedCount": 0,
+        "rejectedCount": 0,
+        "linesGenerated": 0,
+        "averageReviewTime": 0
+      }
+    },
+    "reviewQualityScore": 22,
+    "unreviewedLines": 0,
+    "unreviewedPercentage": 0,
+    "averageFileReviewTime": 48991.666666666664,
+    "reviewedFilesCount": 3
+  },
+  "yesterday": null,
+  "last7Days": [
+    {
+      "date": "2026-11-24",
+      "totalEvents": 0,
+      "totalAISuggestions": 0,
+      "totalAILines": 0,
+      "totalManualLines": 0,
+      "aiPercentage": 0,
+      "averageReviewTime": 0,
+      "sessionCount": 0,
+      "toolBreakdown": {}
+    },
+    {
+      "date": "2026-11-25",
+      "totalEvents": 0,
+      "totalAISuggestions": 0,
+      "totalAILines": 0,
+      "totalManualLines": 0,
+      "aiPercentage": 0,
+      "averageReviewTime": 0,
+      "sessionCount": 0,
+      "toolBreakdown": {}
+    },
+    {
+      "date": "2026-11-26",
+      "totalEvents": 0,
+      "totalAISuggestions": 0,
+      "totalAILines": 0,
+      "totalManualLines": 0,
+      "aiPercentage": 0,
+      "averageReviewTime": 0,
+      "sessionCount": 0,
+      "toolBreakdown": {}
+    },
+    {
+      "date": "2026-11-27",
+      "totalEvents": 0,
+      "totalAISuggestions": 0,
+      "totalAILines": 0,
+      "totalManualLines": 0,
+      "aiPercentage": 0,
+      "averageReviewTime": 0,
+      "sessionCount": 0,
+      "toolBreakdown": {}
+    },
+    {
+      "date": "2026-11-28",
+      "totalEvents": 80,
+      "totalAISuggestions": 12,
+      "totalAILines": 260,
+      "totalManualLines": 65,
+      "aiPercentage": 80,
+      "averageReviewTime": 0,
+      "sessionCount": 0,
+      "toolBreakdown": {
+        "copilot": {
+          "tool": "copilot",
+          "suggestionCount": 0,
+          "acceptedCount": 0,
+          "rejectedCount": 0,
+          "linesGenerated": 0,
+          "averageReviewTime": 0
+        },
+        "cursor": {
+          "tool": "cursor",
+          "suggestionCount": 0,
+          "acceptedCount": 0,
+          "rejectedCount": 0,
+          "linesGenerated": 0,
+          "averageReviewTime": 0
+        },
+        "claude-code": {
+          "tool": "claude-code",
+          "suggestionCount": 12,
+          "acceptedCount": 0,
+          "rejectedCount": 0,
+          "linesGenerated": 1262,
+          "averageReviewTime": 0
+        }
+      },
+      "reviewQualityScore": 100,
+      "unreviewedLines": 0,
+      "unreviewedPercentage": 0,
+      "agentSessionCount": 0,
+      "averageFileReviewTime": 555384,
+      "reviewedFilesCount": 6
+    },
+    {
+      "date": "2026-11-29",
+      "totalEvents": 0,
+      "totalAISuggestions": 0,
+      "totalAILines": 0,
+      "totalManualLines": 0,
+      "aiPercentage": 0,
+      "averageReviewTime": 0,
+      "sessionCount": 0,
+      "toolBreakdown": {
+        "copilot": {
+          "tool": "copilot",
+          "suggestionCount": 0,
+          "acceptedCount": 0,
+          "rejectedCount": 0,
+          "linesGenerated": 0,
+          "averageReviewTime": 0
+        },
+        "cursor": {
+          "tool": "cursor",
+          "suggestionCount": 0,
+          "acceptedCount": 0,
+          "rejectedCount": 0,
+          "linesGenerated": 0,
+          "averageReviewTime": 0
+        },
+        "claude-code": {
+          "tool": "claude-code",
+          "suggestionCount": 0,
+          "acceptedCount": 0,
+          "rejectedCount": 0,
+          "linesGenerated": 0,
+          "averageReviewTime": 0
+        }
+      },
+      "reviewQualityScore": 22,
+      "unreviewedLines": 0,
+      "unreviewedPercentage": 0,
+      "agentSessionCount": 0,
+      "averageFileReviewTime": 48991.666666666664,
+      "reviewedFilesCount": 3
+    },
+    {
+      "date": "2026-11-30",
+      "totalEvents": 20,
+      "totalAISuggestions": 0,
+      "totalAILines": 0,
+      "totalManualLines": 17,
+      "aiPercentage": 0,
+      "averageReviewTime": 0,
+      "sessionCount": 0,
+      "toolBreakdown": {
+        "copilot": {
+          "tool": "copilot",
+          "suggestionCount": 0,
+          "acceptedCount": 0,
+          "rejectedCount": 0,
+          "linesGenerated": 0,
+          "averageReviewTime": 0
+        },
+        "cursor": {
+          "tool": "cursor",
+          "suggestionCount": 0,
+          "acceptedCount": 0,
+          "rejectedCount": 0,
+          "linesGenerated": 0,
+          "averageReviewTime": 0
+        },
+        "claude-code": {
+          "tool": "claude-code",
+          "suggestionCount": 0,
+          "acceptedCount": 0,
+          "rejectedCount": 0,
+          "linesGenerated": 0,
+          "averageReviewTime": 0
+        }
+      },
+      "reviewQualityScore": 22,
+      "unreviewedLines": 0,
+      "unreviewedPercentage": 0,
+      "agentSessionCount": 0,
+      "averageFileReviewTime": 48991.666666666664,
+      "reviewedFilesCount": 3
+    }
+  ],
+  "trends": {
+    "aiPercentage": "increasing",
+    "reviewTime": "stable"
+  },
+  "toolBreakdown": [
+    {
+      "tool": "copilot",
+      "suggestionCount": 0,
+      "acceptedCount": 0,
+      "rejectedCount": 0,
+      "linesGenerated": 0,
+      "averageReviewTime": 0
+    },
+    {
+      "tool": "cursor",
+      "suggestionCount": 0,
+      "acceptedCount": 0,
+      "rejectedCount": 0,
+      "linesGenerated": 0,
+      "averageReviewTime": 0
+    },
+    {
+      "tool": "claude-code",
+      "suggestionCount": 0,
+      "acceptedCount": 0,
+      "rejectedCount": 0,
+      "linesGenerated": 0,
+      "averageReviewTime": 0
+    }
+  ],
+  "codingModes": {
+    "agent": {
+      "lines": 0,
+      "events": 0,
+      "reviewedFiles": 1,
+      "totalFiles": 3,
+      "avgReviewScore": 21.649425287356323,
+      "percentage": 0
+    },
+    "inline": {
+      "lines": 0,
+      "events": 0,
+      "acceptances": 0,
+      "quickAcceptances": 0,
+      "percentage": 0
+    },
+    "chatPaste": {
+      "lines": 0,
+      "events": 0,
+      "avgReviewScore": 0,
+      "percentage": 0
+    },
+    "totalLines": 0
+  },
+  "threshold": {
+    "level": "mid",
+    "blindApprovalTime": 3000,
+    "maxAIPercentage": 60,
+    "minReviewTime": 3000,
+    "streakThreshold": 4
+  },
+  "config": {
+    "experienceLevel": "mid",
+    "blindApprovalThreshold": 2000,
+    "alertFrequency": "medium",
+    "enableGamification": false,
+    "anonymizePaths": true,
+    "trackedTools": {
+      "copilot": true,
+      "cursor": true,
+      "claudeCode": true
+    },
+    "excludedGlobs": [],
+    "onboardingCompleted": false
+  },
+  "snoozeState": {
+    "snoozed": false
+  },
+  "streakDays": 1,
+  "unreviewedFiles": [
+    {
+      "filePath": "deploy.sh",
+      "date": "2026-11-30",
+      "tool": "ai",
+      "reviewQuality": "none",
+      "reviewScore": 0,
+      "isReviewed": false,
+      "linesGenerated": 166,
+      "linesChanged": 166,
+      "linesSinceReview": 0,
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "charactersCount": 0,
+      "agentSessionId": "manual-session",
+      "isAgentGenerated": true,
+      "wasFileOpen": false,
+      "firstGeneratedAt": 1795893185829,
+      "totalReviewTime": 58541,
+      "modificationCount": 0,
+      "totalTimeInFocus": 0,
+      "scrollEventCount": 0,
+      "cursorMovementCount": 0,
+      "editsMade": false,
+      "reviewSessionsCount": 0,
+      "reviewedInTerminal": false
+    },
+    {
+      "filePath": "README.md",
+      "date": "2026-11-30",
+      "tool": "ai",
+      "reviewQuality": "none",
+      "reviewScore": 0,
+      "isReviewed": false,
+      "linesGenerated": 678,
+      "linesChanged": 678,
+      "linesSinceReview": 0,
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "charactersCount": 0,
+      "agentSessionId": "manual-session",
+      "isAgentGenerated": true,
+      "wasFileOpen": false,
+      "firstGeneratedAt": 1795893062477,
+      "totalReviewTime": 59534,
+      "modificationCount": 0,
+      "totalTimeInFocus": 0,
+      "scrollEventCount": 0,
+      "cursorMovementCount": 0,
+      "editsMade": false,
+      "reviewSessionsCount": 0,
+      "reviewedInTerminal": false
+    }
+  ],
+  "terminalReviewedFiles": [],
+  "agentSessions": [],
+  "workspace": {
+    "name": "alu-webstackhttps_ssl",
+    "path": "c:\\Users\\HP\\Downloads\\alu-webstackhttps_ssl",
+    "isMultiRoot": false
+  },
+  "coreMetrics": {
+    "authorship": {
+      "aiPercentage": 0,
+      "manualPercentage": 100,
+      "aiLines": 0,
+      "manualLines": 17,
+      "status": "good",
+      "target": 60
+    },
+    "ownership": {
+      "score": 22,
+      "category": "rushed",
+      "unreviewedPercentage": 0,
+      "unreviewedLines": 0,
+      "filesNeedingReview": 2
+    },
+    "skillHealth": {
+      "status": "excellent",
+      "score": 86,
+      "aiBalanceScore": 100,
+      "reviewQualityScore": 100,
+      "consistencyScore": 29,
+      "trend": "declining",
+      "daysWithActivity": 2,
+      "recommendations": [
+        "Maintain consistent AI usage patterns for better skill development",
+        "Code at least 3-4 days per week to maintain consistency"
+      ],
+      "extremeAIDays": 0,
+      "variance": 1600
+    }
+  },
+  "fileTree": {
+    "name": "root",
+    "path": "",
+    "type": "directory",
+    "children": [],
+    "stats": {
+      "filesChanged": 0,
+      "filesReviewed": 0,
+      "linesAdded": 0,
+      "linesRemoved": 0
+    },
+    "isExpanded": true,
+    "depth": 0
+  },
+  "fileTreeStats": {
+    "totalFiles": 0,
+    "totalAdditions": 0,
+    "totalDeletions": 0,
+    "totalChanges": 0,
+    "filesAdded": 0,
+    "filesModified": 0,
+    "filesDeleted": 0,
+    "reviewedFiles": 0,
+    "unreviewedFiles": 0,
+    "reviewProgress": 0
+  }
+}

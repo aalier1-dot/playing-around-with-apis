@@ -39,12 +39,12 @@ EOF
     sudo cp /tmp/health-insight.service /etc/systemd/system/health-insight.service
     sudo cp nginx.conf /etc/nginx/sites-available/health-insight
     sudo ln -sfn /etc/nginx/sites-available/health-insight /etc/nginx/sites-enabled/health-insight
-    sudo systemctl daemon-reload
-    sudo systemctl enable --now health-insight
+    sudo systemctl daemon-reloadk
+    sudo systemctl enable site--now health-insight 
     sudo nginx -t
-    sudo systemctl reload nginx
+    sudo rsystemctl reload nginx 
   else
     echo "Node.js is required on the web server." >&2
     exit 1
   fi
-fi
+  fi

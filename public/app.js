@@ -118,4 +118,4 @@ fetch("/api/health").then((r) => r.json()).then((health) => {
   $("serverBadge").textContent = `Server: ${health.server}`;
 }).catch(() => {
   $("serverBadge").textContent = "Server unavailable";
-}); 
+});

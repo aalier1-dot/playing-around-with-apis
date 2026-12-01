@@ -1,7 +1,7 @@
 # Drag Performance Health
 HealthInsight is a practical drug-safety web application built with HTML, CSS, JavaScript, Node.js, and Express. It searches the official openFDA drug-adverse-event dataset, summarizes reported reactions, and presents recent event records in a clear interface.
 
-## Features
+## Features 
 
 - Search a drug name and retrieve openFDA adverse-event reports.
 - Review total available records and serious-report counts.

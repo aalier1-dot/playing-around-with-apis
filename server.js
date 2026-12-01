@@ -25,20 +25,20 @@ function cachedJson(key, fetcher, ttl = CACHE_TTL_MS) {
     cache.set(key, { value, expiresAt: now + ttl });
     return value;
   });
-} 
-
+}
 async function fetchJson(url) {
   const response = await fetch(url, {
     headers: { "User-Agent": "HealthInsight/1.0 (+educational project)" },
     signal: AbortSignal.timeout(12_000)
   });
-  if (!response.ok) { 
+  if (!response.ok) {
     throw new Error(`External API returned HTTP ${response.status}`);
-  } 
+  }
   const body = await response.json();
   if (body.error) throw new Error(body.reason || "External API reported an error");
-  return body; 
+  return body;
 }
+
 
 app.get("/api/health", (_req, res) => {
   res.json({
