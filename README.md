@@ -1,4 +1,4 @@
-# HealthInsight
+# Drag Performance Health
 HealthInsight is a practical drug-safety web application built with HTML, CSS, JavaScript, Node.js, and Express. It searches the official openFDA drug-adverse-event dataset, summarizes reported reactions, and presents recent event records in a clear interface.
 
 ## Features
@@ -162,8 +162,8 @@ The main implementation challenge was presenting external health data reliably w
 - Nginx
 - HAProxy
 
-## Deliverable links
+## MY Deliverable links
 
 - GitHub repository: https://github.com/aalier1-dot/playing-around-with-apis
-- Deployed website: `http://18.171.60.47` (after server deployment)
-- Demo video: `<YOUR_DEMO_VIDEO_URL>`
+- Deployed website: https://adhieu.tech/ 
+- Demo video: 
